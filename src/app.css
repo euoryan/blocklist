@@ -1,0 +1,224 @@
+/* Gere com `npm run css` (sai em assets/css/app.css, que é comitado). */
+@import "tailwindcss";
+@import "../assets/css/tema.css";
+@import "./molde.css";
+
+@source "../index.html";
+@source "../docs/index.html";
+@source "../assets/js";
+
+/* Campo de busca com lupa à esquerda e atalho Kbd `/` à direita. */
+@utility busca-caixa {
+  position: relative;
+  display: flex;
+  align-items: center;
+  & .busca-icone {
+    position: absolute;
+    left: 0.625rem;
+    width: 0.875rem;
+    height: 0.875rem;
+    color: var(--muted-foreground);
+    pointer-events: none;
+  }
+  & .busca-atalho {
+    position: absolute;
+    right: 0.375rem;
+    transition: opacity 150ms;
+  }
+  &:focus-within .busca-atalho,
+  &[data-preenchido] .busca-atalho {
+    opacity: 0;
+  }
+  @media (pointer: coarse) {
+    & .busca-atalho {
+      display: none;
+    }
+  }
+}
+
+/* Monograma local 22x22 no lugar do favicon externo. */
+@utility monograma {
+  display: inline-flex;
+  width: 1.375rem;
+  height: 1.375rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  background-color: var(--muted);
+  color: color-mix(in oklch, var(--foreground) 80%, transparent);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1;
+  font-weight: 600;
+  user-select: none;
+}
+
+/* Card de domínio (visão Grade): 36 px, monograma + domínio mono (.tld em cinza). Em celular sem monograma, para caber ~18 caracteres (B7). */
+@utility card-dominio {
+  display: flex;
+  height: 2.25rem;
+  min-width: 0;
+  align-items: center;
+  gap: 0.5rem;
+  padding-inline: 0.5rem 0.625rem;
+  border-radius: var(--radius-md);
+  background-color: var(--card);
+  color: var(--foreground);
+  box-shadow: inset 0 0 0 1px var(--border);
+  text-decoration: none;
+  outline: none;
+  transition: background-color 150ms, box-shadow 150ms;
+  &:hover {
+    background-color: color-mix(in oklch, var(--muted) 65%, var(--card));
+  }
+  &:focus-visible {
+    box-shadow: inset 0 0 0 1px var(--ring), 0 0 0 3px color-mix(in oklab, var(--ring) 50%, transparent);
+  }
+  @media (max-width: 639.98px) {
+    padding-inline: 0.625rem;
+    & .monograma {
+      display: none;
+    }
+  }
+}
+
+/* Pílula w-fit na visão por TLD: 32 px, mesmo idioma visual do card. */
+@utility pilula-dominio {
+  display: inline-flex;
+  height: 2rem;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  align-items: center;
+  gap: 0.375rem;
+  padding-inline: 0.375rem 0.625rem;
+  border-radius: var(--radius-md);
+  background-color: var(--card);
+  color: var(--foreground);
+  box-shadow: inset 0 0 0 1px var(--border);
+  text-decoration: none;
+  outline: none;
+  transition: background-color 150ms, box-shadow 150ms;
+  &:hover {
+    background-color: color-mix(in oklch, var(--muted) 65%, var(--card));
+  }
+  &:focus-visible {
+    box-shadow: inset 0 0 0 1px var(--ring), 0 0 0 3px color-mix(in oklab, var(--ring) 50%, transparent);
+  }
+}
+
+/* Link de domínio nas visões Lista e Tabela. */
+@utility link-dominio {
+  display: block;
+  min-width: 0;
+  flex: 1 1 0%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  letter-spacing: -0.008em;
+  color: var(--foreground);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  outline: none;
+  &:hover {
+    text-decoration: underline;
+    text-decoration-color: color-mix(in oklab, currentColor 30%, transparent);
+    text-underline-offset: 3px;
+  }
+  &:focus-visible {
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--ring) 50%, transparent);
+  }
+}
+
+/* Cabeçalho de grupo TLD: 32 px (M3) com anel de foco de 3 px do molde (M6). */
+@utility tld-cabeca {
+  display: flex;
+  height: 2rem;
+  width: 100%;
+  align-items: center;
+  gap: 0.75rem;
+  padding-inline: 0.75rem;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 150ms, box-shadow 150ms;
+  &:hover,
+  &:focus-visible {
+    background-color: color-mix(in oklch, var(--muted) 50%, transparent);
+  }
+  &:focus-visible {
+    box-shadow: inset 0 0 0 1px var(--ring), inset 0 0 0 3px color-mix(in oklab, var(--ring) 50%, transparent);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+/* Barra interativa do gráfico Panorama TLD. */
+@utility barra-tld {
+  display: flex;
+  width: 100%;
+  height: 1.75rem;
+  align-items: center;
+  gap: 0.625rem;
+  padding-inline: 0.5rem;
+  border-radius: var(--radius-md);
+  background-color: transparent;
+  color: var(--foreground);
+  cursor: pointer;
+  outline: none;
+  transition: background-color 150ms, box-shadow 150ms;
+  &:hover {
+    background-color: color-mix(in oklch, var(--muted) 70%, transparent);
+  }
+  &[aria-pressed="true"] {
+    background-color: var(--muted);
+    box-shadow: inset 0 0 0 1px var(--border);
+  }
+  &:focus-visible {
+    box-shadow: inset 0 0 0 1px var(--ring), 0 0 0 3px color-mix(in oklab, var(--ring) 50%, transparent);
+  }
+}
+
+/* ChartTooltipContent estilo Pegasus: flutuante no body, não cortado pelo cartão. */
+@layer components {
+  .grafico-dica {
+    position: fixed;
+    z-index: 75;
+    top: 0;
+    left: 0;
+    min-width: 11rem;
+    padding: 0.5rem 0.625rem;
+    border-radius: var(--radius-md);
+    background-color: var(--popover);
+    color: var(--popover-foreground);
+    box-shadow: 0 0 0 1px var(--border), 0 6px 16px -4px rgb(0 0 0 / 0.12), 0 2px 6px -2px rgb(0 0 0 / 0.08);
+    font-size: 0.75rem;
+    line-height: 1.35;
+    pointer-events: none;
+    animation: dica-abre 120ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  [data-theme="dark"] .grafico-dica {
+    box-shadow: 0 0 0 1px oklch(1 0 0 / 0.12), 0 8px 20px rgb(0 0 0 / 0.45);
+  }
+  .grafico-dica[hidden] {
+    display: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .grafico-dica {
+      animation: none;
+    }
+  }
+}
+
+/* ToggleGroup de largura total (Exportar): itens repartem a largura do cartão. */
+.alternar.alternar-total {
+  width: 100%;
+}
+.alternar.alternar-total > * {
+  flex: 1 1 0%;
+}

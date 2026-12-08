@@ -1,0 +1,13 @@
+{
+  "name": "blocklist",
+  "private": true,
+  "description": "Catálogo de mais de 11 mil domínios adultos para bloqueio de rede, com busca e download em quatro formatos.",
+  "scripts": {
+    "css": "tailwindcss -i src/app.css -o assets/css/app.css --minify",
+    "css:watch": "tailwindcss -i src/app.css -o assets/css/app.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}
