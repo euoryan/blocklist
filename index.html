@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Blocklist +18 | euoryan</title>
+  <meta name="description" content="Lista aberta com mais de 11 mil domínios adultos para bloqueio de rede. Pesquise e baixe em TXT, CSV, JSON ou HTML.">
+  <link rel="canonical" href="https://euoryan.com/blocklist/">
+  <meta name="theme-color" content="#fefefe" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <script>
+    (function () {
+      var p = 'system';
+      try { p = localStorage.getItem('theme_preference') || 'system'; } catch (e) {}
+      var t = p === 'light' || p === 'dark' ? p
+        : (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preload" href="./assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/css/app.css?v=9">
+  <script type="importmap">
+    {
+      "imports": {
+        "molde/ui": "./assets/js/molde/ui.js?v=6",
+        "molde/tema": "./assets/js/molde/tema.js?v=6",
+        "molde/menu": "./assets/js/molde/menu.js?v=6",
+        "blocklist/lista": "./assets/js/lista.js?v=7",
+        "blocklist/visoes": "./assets/js/visoes.js?v=8",
+        "blocklist/exportar": "./assets/js/exportar.js?v=7"
+      }
+    }
+  </script>
+  <script type="module" src="./assets/js/main.js?v=9"></script>
+</head>
+<body class="flex min-h-dvh flex-col">
+  <a href="#conteudo" class="btn btn-contorno sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50">Pular para o conteúdo</a>
+
+  <!-- molde: cabeçalho -->
+  <header class="border-b pt-[env(safe-area-inset-top)]">
+    <div class="casca flex h-14 items-center justify-between">
+      <div class="flex items-end gap-2.5">
+        <div class="relative flex">
+          <button type="button" id="logoBotao" class="-m-1 flex cursor-pointer items-center rounded-md p-1 text-[#1f1f1f] outline-none transition-colors hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50 aria-expanded:bg-muted dark:text-foreground" aria-haspopup="menu" aria-expanded="false" aria-controls="logoMenu" aria-label="Menu do euoryan" data-dica="Menu">
+            <svg viewBox="0 0 150.83 56" class="block h-5 w-auto fill-current" aria-hidden="true" focusable="false"><path d="M33.09 55.98Q29.92 55.98 27.92 53.71Q25.92 51.45 25.99 47.37L26.07 38.98Q26.14 34.9 25.61 32.78Q25.08 30.67 23.65 29.91Q22.21 29.16 19.42 29.16Q17.76 29.16 16.96 29.76Q16.17 30.37 15.87 31.65L11.48 50.01Q11.11 51.6 11.56 52.2Q12.01 52.81 13.9 53.11L17.23 53.56Q18.28 53.64 18.28 54.39Q18.28 55.3 17.08 55.3H1.06Q0 55.3 0 54.54Q0 53.71 1.51 53.49L3.02 53.26Q4.68 53.03 5.33 52.47Q5.97 51.9 6.27 50.31L16.55 5.89Q16.92 4.3 16.55 3.77Q16.17 3.24 14.66 2.94L13.15 2.64Q12.16 2.41 12.16 1.81Q12.16 0.9 13.52 0.9H28.86Q33.32 0.9 36.27 2.49Q39.21 4.07 40.69 6.72Q42.16 9.36 42.16 12.54Q42.16 16.54 40.12 19.79Q38.08 23.04 34.79 25.27Q31.51 27.5 27.73 28.55Q27.28 28.63 27.24 28.97Q27.2 29.31 27.65 29.54Q29.77 30.67 30.52 32.71Q31.28 34.75 31.28 38.15V45.86Q31.28 50.01 32.19 51.56Q33.09 53.11 34.68 53.11Q35.28 53.11 35.74 52.92Q36.19 52.73 36.95 52.2Q37.55 51.67 38.04 51.9Q38.53 52.13 38.53 52.73Q38.53 53.79 36.95 54.88Q35.36 55.98 33.09 55.98ZM22.06 27.27Q25.84 27.27 29.16 25.23Q32.49 23.19 34.57 19.71Q36.64 16.24 36.64 11.93Q36.64 7.7 34.57 5.24Q32.49 2.79 27.35 2.79Q22.52 2.79 21.76 5.81L17.76 23.11Q16.77 27.27 22.06 27.27Z"/><path d="M46.79 35.73Q46.03 35.73 46.18 34.98L46.41 33.92Q46.56 33.16 47.39 33.16H87.51Q88.19 33.16 88.04 33.92L87.82 34.98Q87.66 35.73 86.91 35.73Z"/><path d="M95.13 55.3Q94.07 55.3 94.07 54.54Q94.07 53.71 95.58 53.49L97.09 53.26Q98.75 53.03 99.36 52.47Q99.96 51.9 100.34 50.31L110.62 5.89Q110.99 4.38 110.62 3.81Q110.24 3.24 108.73 2.94L107.22 2.64Q106.23 2.41 106.23 1.81Q106.23 0.9 107.59 0.9H122.03Q127.09 0.9 130.26 3.7Q133.43 6.49 133.43 10.95Q133.43 15.18 130.41 18.96Q127.39 22.74 122.33 24.47Q121.95 24.55 121.95 24.81Q121.95 25.08 122.33 25.23Q126.26 26.66 128.3 29.84Q130.34 33.01 130.34 37.24Q130.34 42.23 127.69 46.35Q125.05 50.46 120.55 52.88Q116.06 55.3 110.54 55.3ZM115.83 24.25Q119.15 24.25 121.91 22.51Q124.67 20.77 126.33 17.79Q127.99 14.8 127.99 11.25Q127.99 7.25 125.99 5.02Q123.99 2.79 120.44 2.79Q116.51 2.79 115.83 5.81L112.58 20.09Q112.05 22.36 112.81 23.3Q113.56 24.25 115.83 24.25ZM110.77 53.41Q114.77 53.41 117.95 51.26Q121.12 49.1 122.97 45.33Q124.82 41.55 124.82 36.86Q124.82 31.73 122.44 28.93Q120.06 26.14 115.75 26.14Q111.07 26.14 110.24 30.14L106.08 48.2Q104.87 53.41 110.77 53.41Z"/><circle cx="142.43" cy="47.5" r="7.45" fill="none" stroke="currentColor" stroke-width=".7"/><path d="M143.21 52.3Q141.96 52.3 141.02 51.7Q140.08 51.1 139.57 50.02Q139.05 48.94 139.05 47.45Q139.05 46.03 139.62 44.95Q140.18 43.88 141.14 43.29Q142.09 42.7 143.26 42.7Q143.95 42.7 144.47 42.8Q145 42.89 145.4 43.05Q145.6 43.14 145.6 43.32L145.66 45.3Q145.66 45.52 145.45 45.52Q145.27 45.52 145.22 45.35L145.05 44.87Q144.69 43.86 144.23 43.47Q143.76 43.08 143.12 43.08Q141.94 43.08 141.15 44.2Q140.37 45.32 140.37 47.45Q140.37 48.91 140.77 49.91Q141.16 50.91 141.8 51.42Q142.43 51.92 143.14 51.92Q143.9 51.92 144.36 51.56Q144.83 51.2 145.15 50.16L145.35 49.52Q145.4 49.33 145.62 49.35Q145.81 49.38 145.81 49.57L145.74 51.68Q145.74 51.86 145.52 51.95Q145.12 52.11 144.57 52.2Q144.02 52.3 143.21 52.3Z"/></svg>
+          </button>
+          <div id="logoMenu" role="menu" aria-label="euoryan" class="menu menu-padrao absolute left-0 top-full z-40 mt-2 w-60" hidden>
+            <a role="menuitem" tabindex="-1" href="./docs/">
+              <svg class="lucide lucide-book-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg>
+              Docs
+            </a>
+            <a role="menuitem" tabindex="-1" href="https://euoryan.com/">
+              <svg class="lucide lucide-house" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+              Página inicial
+            </a>
+            <a role="menuitem" tabindex="-1" href="https://euoryan.com/politica/">
+              <svg class="lucide lucide-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+              Privacidade
+            </a>
+          <div class="menu-separador" role="separator"></div>
+          <div role="group" aria-labelledby="logoMenuAtalhos">
+            <p class="menu-rotulo" id="logoMenuAtalhos">Atalhos de teclado</p>
+            <dl class="menu-atalhos">
+              <dt>Buscar</dt>
+              <dd><kbd class="tecla">/</kbd></dd>
+              <dt>Limpar a busca</dt>
+              <dd><kbd class="tecla">Esc</kbd></dd>
+            </dl>
+          </div>
+          <div class="menu-separador" role="separator"></div>
+          <div class="menu-pe">
+            <p>Blocklist +18</p>
+            <p>Lista aberta para bloqueio de rede.</p>
+          </div>
+          </div>
+        </div>
+        <span class="pb-px text-[0.9375rem] leading-none text-muted-foreground/50" aria-hidden="true">/</span>
+        <span class="pb-px text-[0.9375rem] font-medium leading-none tracking-[-0.01em] text-foreground/80">blocklist</span>
+      </div>
+      <div class="relative">
+        <button type="button" id="temaBotao" class="btn btn-fantasma btn-icone" aria-haspopup="menu" aria-expanded="false" aria-controls="temaMenu" aria-label="Tema" data-dica="Tema">
+          <svg class="lucide lucide-sun" data-icone-tema="light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="lucide lucide-moon" data-icone-tema="dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+        </button>
+        <div id="temaMenu" role="menu" aria-label="Tema" class="menu absolute right-0 top-full z-40 mt-1.5 w-40" hidden>
+          <button type="button" role="menuitemradio" aria-checked="false" data-tema="system" tabindex="-1">
+            <svg class="lucide lucide-monitor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+            Sistema
+          </button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-tema="light" tabindex="-1">
+            <svg class="lucide lucide-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            Claro
+          </button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-tema="dark" tabindex="-1">
+            <svg class="lucide lucide-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+            Escuro
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="casca flex-1 pb-16 pt-4 sm:pt-8">
+    <!-- molde: cabeçalho de página -->
+    <header class="mb-6 grid min-w-0 gap-0.5">
+      <h1 id="tituloPagina" class="titulo-pagina"><span class="min-w-0 truncate">Blocklist +18</span></h1>
+      <p class="descricao-pagina"><span id="hdr-count">Mais de 11 mil</span> domínios adultos para bloqueio de rede.</p>
+    </header>
+
+    <!-- blocklist: grade de 2 colunas em >= 1120 px (728 + 336 px); 1 col + dupla lateral em 768/1024 -->
+    <div class="grade-ferramenta min-[70rem]:grid-cols-[minmax(0,1fr)_21rem]">
+      <!-- Coluna principal: Explorador de domínios -->
+      <section aria-labelledby="tituloPagina" class="cartao cartao-pareado min-[70rem]:parear min-w-0">
+        <div class="cartao-cabeca flex items-center justify-between gap-2">
+          <div class="flex min-w-0 items-center gap-2">
+            <h2 class="cartao-titulo">Domínios</h2>
+            <span class="selo selo-secundario" id="result-info" aria-live="polite" hidden></span>
+            <button type="button" id="tld-filtro" class="btn btn-contorno btn-xs gap-1.5" hidden></button>
+          </div>
+        </div>
+
+        <!-- Barra de busca, selects e ToggleGroup de 4 ícones -->
+        <div id="toolbar" class="grid grid-cols-[minmax(0,1fr)_auto] gap-2 border-b p-3 sm:flex sm:h-[57px] sm:items-center sm:px-4 sm:py-0">
+          <div id="buscaCaixa" class="busca-caixa order-1 min-w-0 sm:flex-1">
+            <svg class="lucide lucide-search busca-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+            <label for="search" class="sr-only">Buscar domínio</label>
+            <input type="search" id="search" class="campo pl-8 pr-8" placeholder="Buscar domínio, .org…" autocomplete="off" autocapitalize="off" spellcheck="false">
+            <kbd class="tecla busca-atalho" aria-hidden="true">/</kbd>
+          </div>
+
+          <div class="order-3 col-span-2 grid grid-cols-2 gap-2 sm:order-2 sm:col-span-1 sm:flex sm:shrink-0 sm:items-center sm:gap-2">
+            <label for="sel-show" class="sr-only">Exibir</label>
+            <select id="sel-show" class="campo campo-select sm:w-[7.5rem] lg:w-[8.5rem]" aria-label="Exibir quantidade" data-dica="Limite de itens">
+              <option value="100">Mostrar 100</option>
+              <option value="500">Mostrar 500</option>
+              <option value="1000">Mostrar 1.000</option>
+              <option value="all" selected>Mostrar todos</option>
+            </select>
+
+            <label for="sel-sort" class="sr-only">Ordenar</label>
+            <select id="sel-sort" class="campo campo-select sm:w-[6.75rem] lg:w-[8rem]" aria-label="Ordenar lista" data-dica="Ordenação">
+              <option value="default">Ordem padrão</option>
+              <option value="az">De A a Z</option>
+              <option value="za">De Z a A</option>
+              <option value="tld">Por TLD</option>
+              <option value="len">Por tamanho</option>
+            </select>
+          </div>
+
+          <div class="alternar alternar-icone order-2 shrink-0 sm:order-3" role="radiogroup" aria-label="Modo de visualização" id="visoes">
+            <button type="button" role="radio" aria-checked="true" data-visao="grid" aria-label="Grade" data-dica="Grade">
+              <svg class="lucide lucide-layout-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+            </button>
+            <button type="button" role="radio" aria-checked="false" tabindex="-1" data-visao="list" aria-label="Lista" data-dica="Lista">
+              <svg class="lucide lucide-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/></svg>
+            </button>
+            <button type="button" role="radio" aria-checked="false" tabindex="-1" data-visao="tld" aria-label="Agrupar por TLD" data-dica="Por TLD">
+              <svg class="lucide lucide-layout-panel-top" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/></svg>
+            </button>
+            <button type="button" role="radio" aria-checked="false" tabindex="-1" data-visao="table" aria-label="Tabela" data-dica="Tabela">
+              <svg class="lucide lucide-table-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18"/><path d="M9 3v18"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="relative flex min-h-0 flex-1 flex-col">
+          <div id="sites-wrap" class="rolagem relative h-64 sm:h-96 min-[70rem]:h-auto min-[70rem]:flex-1" role="region" aria-label="Lista de domínios" tabindex="0">
+            <p class="flex h-full items-center justify-center text-muted-foreground">Carregando domínios…</p>
+          </div>
+          <p class="pointer-events-none absolute bottom-0 left-0 right-3 z-10 border-t bg-card/95 px-4 py-1.5 text-xs tabular-nums text-muted-foreground backdrop-blur-xs" id="list-note" hidden></p>
+        </div>
+      </section>
+
+      <!-- Coluna lateral: Exportar + Panorama TLD -->
+      <div class="grid min-w-0 gap-6 md:grid-cols-2 min-[70rem]:grid-cols-1">
+        <section aria-labelledby="tituloExportar" class="cartao flex min-w-0 flex-col">
+          <div class="cartao-cabeca flex items-center justify-between gap-3">
+            <h2 id="tituloExportar" class="cartao-titulo">Exportar</h2>
+          </div>
+          <div class="flex flex-1 flex-col gap-3 p-4">
+            <div id="downloads" class="alternar alternar-total" role="radiogroup" aria-label="Formato da lista">
+              <button type="button" role="radio" aria-checked="true" data-formato="txt" data-dica="Lista simples, um domínio por linha">TXT</button>
+              <button type="button" role="radio" aria-checked="false" tabindex="-1" data-formato="csv" data-dica="Planilha com domínio e TLD">CSV</button>
+              <button type="button" role="radio" aria-checked="false" tabindex="-1" data-formato="json" data-dica="Objeto JSON com metadados">JSON</button>
+              <button type="button" role="radio" aria-checked="false" tabindex="-1" data-formato="html" data-dica="Tabela HTML pronta para consulta">HTML</button>
+            </div>
+            <textarea id="copy-area" class="campo h-16 resize-none py-2 font-mono leading-5 md:min-h-16 md:flex-1 md:text-xs min-[70rem]:h-16 min-[70rem]:flex-none" readonly spellcheck="false" aria-label="Lista completa de domínios no formato escolhido" placeholder="Carregando…"></textarea>
+          </div>
+          <div class="cartao-pe">
+            <div class="acoes-cartao">
+              <button type="button" id="copy-btn" class="btn btn-contorno">
+                <svg class="lucide lucide-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                <svg class="lucide lucide-check icone-copiado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span id="copy-lbl">Copiar</span>
+              </button>
+              <button type="button" id="baixar-btn" class="btn btn-primario">
+                <svg class="lucide lucide-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>
+                <span id="baixar-lbl">Baixar .txt</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="tituloDistribuicao" class="cartao min-w-0">
+          <div class="cartao-cabeca flex items-center justify-between gap-2">
+            <h2 id="tituloDistribuicao" class="cartao-titulo">TLDs mais comuns</h2>
+          </div>
+          <div class="p-3">
+            <ul class="grid gap-0.5" id="dist-bars" aria-label="Distribuição dos 8 principais TLDs"></ul>
+          </div>
+          <dl class="grid grid-cols-3 border-t text-xs">
+            <div class="flex flex-col gap-0.5 border-r px-3.5 py-1.5"><dt class="text-muted-foreground">Total</dt><dd class="font-medium tabular-nums" id="st-total">—</dd></div>
+            <div class="flex flex-col gap-0.5 border-r px-3.5 py-1.5"><dt class="text-muted-foreground">TLDs</dt><dd class="font-medium tabular-nums" id="st-tlds">—</dd></div>
+            <div class="flex flex-col gap-0.5 px-3.5 py-1.5"><dt class="text-muted-foreground">Atualizado</dt><dd class="font-medium tabular-nums" id="st-date">—</dd></div>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- molde: rodapé e aviso -->
+  <footer class="border-t pb-[env(safe-area-inset-bottom)] text-muted-foreground">
+    <div class="casca grid grid-cols-2 gap-x-8 gap-y-10 pb-12 pt-10 text-ui sm:grid-cols-[minmax(0,1fr)_auto_auto] sm:gap-x-16">
+      <div class="col-span-2 min-w-0 sm:col-span-1">
+        <a href="https://euoryan.com/" class="-m-1 inline-flex h-7 items-center gap-2.5 rounded-md p-1 text-foreground outline-none focus-visible:ring-3 focus-visible:ring-ring/50" aria-label="euoryan, página inicial">
+          <svg viewBox="0 0 150.83 56" class="block h-4 w-auto fill-current" aria-hidden="true" focusable="false"><path d="M33.09 55.98Q29.92 55.98 27.92 53.71Q25.92 51.45 25.99 47.37L26.07 38.98Q26.14 34.9 25.61 32.78Q25.08 30.67 23.65 29.91Q22.21 29.16 19.42 29.16Q17.76 29.16 16.96 29.76Q16.17 30.37 15.87 31.65L11.48 50.01Q11.11 51.6 11.56 52.2Q12.01 52.81 13.9 53.11L17.23 53.56Q18.28 53.64 18.28 54.39Q18.28 55.3 17.08 55.3H1.06Q0 55.3 0 54.54Q0 53.71 1.51 53.49L3.02 53.26Q4.68 53.03 5.33 52.47Q5.97 51.9 6.27 50.31L16.55 5.89Q16.92 4.3 16.55 3.77Q16.17 3.24 14.66 2.94L13.15 2.64Q12.16 2.41 12.16 1.81Q12.16 0.9 13.52 0.9H28.86Q33.32 0.9 36.27 2.49Q39.21 4.07 40.69 6.72Q42.16 9.36 42.16 12.54Q42.16 16.54 40.12 19.79Q38.08 23.04 34.79 25.27Q31.51 27.5 27.73 28.55Q27.28 28.63 27.24 28.97Q27.2 29.31 27.65 29.54Q29.77 30.67 30.52 32.71Q31.28 34.75 31.28 38.15V45.86Q31.28 50.01 32.19 51.56Q33.09 53.11 34.68 53.11Q35.28 53.11 35.74 52.92Q36.19 52.73 36.95 52.2Q37.55 51.67 38.04 51.9Q38.53 52.13 38.53 52.73Q38.53 53.79 36.95 54.88Q35.36 55.98 33.09 55.98ZM22.06 27.27Q25.84 27.27 29.16 25.23Q32.49 23.19 34.57 19.71Q36.64 16.24 36.64 11.93Q36.64 7.7 34.57 5.24Q32.49 2.79 27.35 2.79Q22.52 2.79 21.76 5.81L17.76 23.11Q16.77 27.27 22.06 27.27Z"/><path d="M46.79 35.73Q46.03 35.73 46.18 34.98L46.41 33.92Q46.56 33.16 47.39 33.16H87.51Q88.19 33.16 88.04 33.92L87.82 34.98Q87.66 35.73 86.91 35.73Z"/><path d="M95.13 55.3Q94.07 55.3 94.07 54.54Q94.07 53.71 95.58 53.49L97.09 53.26Q98.75 53.03 99.36 52.47Q99.96 51.9 100.34 50.31L110.62 5.89Q110.99 4.38 110.62 3.81Q110.24 3.24 108.73 2.94L107.22 2.64Q106.23 2.41 106.23 1.81Q106.23 0.9 107.59 0.9H122.03Q127.09 0.9 130.26 3.7Q133.43 6.49 133.43 10.95Q133.43 15.18 130.41 18.96Q127.39 22.74 122.33 24.47Q121.95 24.55 121.95 24.81Q121.95 25.08 122.33 25.23Q126.26 26.66 128.3 29.84Q130.34 33.01 130.34 37.24Q130.34 42.23 127.69 46.35Q125.05 50.46 120.55 52.88Q116.06 55.3 110.54 55.3ZM115.83 24.25Q119.15 24.25 121.91 22.51Q124.67 20.77 126.33 17.79Q127.99 14.8 127.99 11.25Q127.99 7.25 125.99 5.02Q123.99 2.79 120.44 2.79Q116.51 2.79 115.83 5.81L112.58 20.09Q112.05 22.36 112.81 23.3Q113.56 24.25 115.83 24.25ZM110.77 53.41Q114.77 53.41 117.95 51.26Q121.12 49.1 122.97 45.33Q124.82 41.55 124.82 36.86Q124.82 31.73 122.44 28.93Q120.06 26.14 115.75 26.14Q111.07 26.14 110.24 30.14L106.08 48.2Q104.87 53.41 110.77 53.41Z"/><circle cx="142.43" cy="47.5" r="7.45" fill="none" stroke="currentColor" stroke-width=".7"/><path d="M143.21 52.3Q141.96 52.3 141.02 51.7Q140.08 51.1 139.57 50.02Q139.05 48.94 139.05 47.45Q139.05 46.03 139.62 44.95Q140.18 43.88 141.14 43.29Q142.09 42.7 143.26 42.7Q143.95 42.7 144.47 42.8Q145 42.89 145.4 43.05Q145.6 43.14 145.6 43.32L145.66 45.3Q145.66 45.52 145.45 45.52Q145.27 45.52 145.22 45.35L145.05 44.87Q144.69 43.86 144.23 43.47Q143.76 43.08 143.12 43.08Q141.94 43.08 141.15 44.2Q140.37 45.32 140.37 47.45Q140.37 48.91 140.77 49.91Q141.16 50.91 141.8 51.42Q142.43 51.92 143.14 51.92Q143.9 51.92 144.36 51.56Q144.83 51.2 145.15 50.16L145.35 49.52Q145.4 49.33 145.62 49.35Q145.81 49.38 145.81 49.57L145.74 51.68Q145.74 51.86 145.52 51.95Q145.12 52.11 144.57 52.2Q144.02 52.3 143.21 52.3Z"/></svg>
+          <span class="text-muted-foreground/50" aria-hidden="true">/</span>
+          <span class="font-medium" aria-hidden="true">blocklist</span>
+        </a>
+        <p class="mt-4 min-[380px]:whitespace-nowrap">Lista aberta para bloqueio de rede</p>
+        <p class="mt-2.5">© <span id="anoAtual">2026</span> euoryan</p>
+      </div>
+      <nav aria-label="Links do blocklist" class="col-span-2 grid grid-cols-subgrid">
+        <div class="min-w-0">
+          <p id="rodape-recursos" class="font-medium text-foreground">Recursos</p>
+          <ul aria-labelledby="rodape-recursos" class="mt-4 grid justify-items-start gap-2.5">
+            <li><a class="link-discreto" href="./docs/">Documentação</a></li>
+            <li><a class="link-discreto" href="https://github.com/euoryan/blocklist" rel="noopener">Código no GitHub</a></li>
+            <li><a class="link-discreto" href="https://euoryan.com/contato/">Contato</a></li>
+          </ul>
+        </div>
+        <div class="min-w-0">
+          <p id="rodape-legal" class="font-medium text-foreground">Legal</p>
+          <ul aria-labelledby="rodape-legal" class="mt-4 grid justify-items-start gap-2.5">
+            <li><a class="link-discreto" href="https://euoryan.com/politica/">Privacidade</a></li>
+            <li><a class="link-discreto" href="https://euoryan.com/termos/">Termos</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+</body>
+</html>
